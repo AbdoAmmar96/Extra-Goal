@@ -21,7 +21,7 @@
           <td>@if($a->category)<span class="badge">{{ $a->category->name }}</span>@endif</td>
           <td>{{ number_format($a->views) }}</td>
           <td>{{ optional($a->published_at)->format('Y-m-d') }}</td>
-          <td class="row-actions"><a href="{{ route('admin.resource.edit','articles',$a->id) }}" class="btn btn-ghost btn-sm">تعديل</a></td>
+          <td class="row-actions"><a href="{{ route('admin.resource.edit', ['articles', $a->id]) }}" class="btn btn-ghost btn-sm">تعديل</a></td>
         </tr>
       @empty
         <tr><td colspan="5" style="text-align:center;color:var(--text-3)">لا توجد أخبار بعد.</td></tr>
