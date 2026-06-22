@@ -1,0 +1,33 @@
+# ===== الملفات المتولّدة والحساسة من مشروع لارافيل (extra-goal/) =====
+# نرفع كود المشروع، ونعتمد على .gitignore الداخلي لمجلدات storage/bootstrap.
+# هنا نستثني بس الأشياء الكبيرة/الحساسة على مستوى الجذر.
+
+/extra-goal/vendor/
+/extra-goal/node_modules/
+/extra-goal/.env
+/extra-goal/.env.backup
+/extra-goal/.env.production
+/extra-goal/auth.json
+
+# قاعدة البيانات المحلية (SQLite)
+/extra-goal/database/database.sqlite
+/extra-goal/database/*.sqlite
+/extra-goal/database/*.sqlite-journal
+
+# أصول مبنية / روابط
+/extra-goal/public/build/
+/extra-goal/public/hot
+/extra-goal/public/storage
+/extra-goal/storage/*.key
+/extra-goal/storage/pail
+/extra-goal/_ide_helper.php
+/extra-goal/.phpunit.result.cache
+
+# ملفات IDE / نظام
+*.log
+.DS_Store
+Thumbs.db
+/.idea
+/.vscode
+/.zed
+/.nova
